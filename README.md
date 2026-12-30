@@ -57,6 +57,13 @@
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline">
 </p>
 
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jp4812/jp4812/output/github-contribution-grid-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/jp4812/jp4812/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph for jp4812">
+</picture>
+</p>
+
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fold-analytics-dark.svg"><img src="profile/cards/fold-analytics-light.svg" width="96%" alt="GitHub Stats & Activity Graph. Click to expand or collapse."></picture></summary>
 
