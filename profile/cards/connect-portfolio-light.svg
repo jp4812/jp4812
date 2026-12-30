@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="104" viewBox="0 0 400 104" role="img" aria-label="Portfolio: jemil-patel-portfolio.vercel.app">
+  <style>text{font-family:ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace}</style>
+  <rect x="1" y="1" width="398" height="102" rx="16" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="2"/>
+  <rect x="20" y="24" width="56" height="56" rx="12" fill="#DDF4FF"/>
+  <g transform="translate(36,40)" fill="#0969DA"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm7.93 9h-3.09a15.3 15.3 0 0 0-1.38-5.07A8.03 8.03 0 0 1 19.93 11zM12 4.07A13.3 13.3 0 0 1 14.82 11H9.18A13.3 13.3 0 0 1 12 4.07zM4.07 13h3.09a15.3 15.3 0 0 0 1.38 5.07A8.03 8.03 0 0 1 4.07 13zM7.16 11H4.07a8.03 8.03 0 0 1 4.47-5.07A15.3 15.3 0 0 0 7.16 11zm4.84 8.93A13.3 13.3 0 0 1 9.18 13h5.64A13.3 13.3 0 0 1 12 19.93zm3.46-1.86A15.3 15.3 0 0 0 16.84 13h3.09a8.03 8.03 0 0 1-4.47 5.07z"/></g>
+  <text x="94" y="47" font-size="20" font-weight="700" fill="#1F2328">Portfolio</text>
+  <text x="94" y="73" font-size="15" fill="#656D76">jemil-patel-portfolio.vercel.app</text>
+</svg>

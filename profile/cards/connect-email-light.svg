@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="104" viewBox="0 0 400 104" role="img" aria-label="Email: jemilpatel4812@gmail.com">
+  <style>text{font-family:ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace}</style>
+  <rect x="1" y="1" width="398" height="102" rx="16" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="2"/>
+  <rect x="20" y="24" width="56" height="56" rx="12" fill="#DDF4FF"/>
+  <g transform="translate(36,40)" fill="#0969DA"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></g>
+  <text x="94" y="47" font-size="20" font-weight="700" fill="#1F2328">Email</text>
+  <text x="94" y="73" font-size="15" fill="#656D76">jemilpatel4812@gmail.com</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="72" viewBox="0 0 1280 72" role="img" aria-label="GitHub Stats &amp; Activity Graph">
+  <style>text{font-family:ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace}</style>
+  <rect x="1" y="1" width="1278" height="70" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="2"/>
+  <text x="32" y="43" font-size="20" font-weight="700" fill="#0969DA">GitHub Stats &amp; Activity Graph</text>
+  <text x="1248" y="43" font-size="16" fill="#656D76" text-anchor="end">Click to expand or collapse</text>
+</svg>

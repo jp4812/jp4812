@@ -1,184 +1,89 @@
-<div align="center">
+<!-- Made by profile/render.py. Edit profile/render.py and run "python3 profile/render.py" to regenerate cards. -->
 
-<img src="./assets/banner.png" width="100%" alt="Jemil Patel — Full-Stack · Backend · AI"/>
+<p align="center">
+<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Jemil Patel: Computer Science Undergraduate at Nirma University"></picture></a>
+</p>
 
-<br/><br/>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-connect-dark.svg"><img src="profile/cards/h-connect-light.svg" width="100%" alt="Connect"></picture></h3>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=00F0FF&center=true&vCenter=true&width=650&lines=Software+Development;Full-Stack+Development;Backend+Engineering;Exploring+Artificial+Intelligence;Always+Learning.+Always+Exploring." alt="Typing animation"/>
-</a>
+<p align="center">
+<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/connect-portfolio-dark.svg"><img src="profile/cards/connect-portfolio-light.svg" width="32.2%" alt="Portfolio: jemil-patel-portfolio.vercel.app"></picture></a>
+<a href="https://www.linkedin.com/in/jemil-patel-630292304/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/connect-linkedin-dark.svg"><img src="profile/cards/connect-linkedin-light.svg" width="32.2%" alt="LinkedIn: Jemil Patel"></picture></a>
+<a href="mailto:jemilpatel4812@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/connect-email-dark.svg"><img src="profile/cards/connect-email-light.svg" width="32.2%" alt="Email: jemilpatel4812@gmail.com"></picture></a>
+</p>
 
-<br/>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=jp4812&label=Profile%20views&color=1F6FEB&style=for-the-badge" alt="Profile views">
+<img src="https://img.shields.io/github/followers/jp4812?label=Followers&color=1F6FEB&style=for-the-badge" alt="Followers">
+</p>
 
-<a href="https://jemil-patel-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-0A0A12?style=for-the-badge&logo=vercel&logoColor=00F0FF&labelColor=00F0FF&color=0A0A12" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/jemil-patel-630292304/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A0A12?style=for-the-badge&logo=linkedin&logoColor=FF007F&labelColor=FF007F&color=0A0A12" alt="LinkedIn"/>
-</a>
-<a href="mailto:jemilpatel4812@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0A0A12?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=00F0FF&color=0A0A12" alt="Email"/>
-</a>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About Me: Computer Science undergraduate at Nirma University focused on software development, full-stack systems, backend engineering, and AI."></picture>
+</p>
 
-<br/><br/>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-skills-dark.svg"><img src="profile/cards/h-skills-light.svg" width="100%" alt="Tech Stack"></picture></h3>
 
-<img src="https://komarev.com/ghpvc/?username=jp4812&label=Profile%20Views&color=00F0FF&labelColor=0A0A12&style=flat-square" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/jp4812?label=Followers&style=flat-square&color=FF007F&labelColor=0A0A12" alt="Followers"/>
-<img src="https://img.shields.io/badge/Summer_2027_Internship-OPEN-FCEE09?style=flat-square&labelColor=0A0A12" alt="Open to Summer 2027 Internship Opportunities"/>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skills-dark.svg"><img src="profile/cards/skills-light.svg" width="100%" alt="Technical Skills: C++, C, Python, JavaScript, TypeScript, React, Next.js, Vue.js, Node.js, Express.js, MongoDB, PostgreSQL, MySQL, Redis, Scikit-Learn, Docker, Git"></picture>
+</p>
 
-</div>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-projects-dark.svg"><img src="profile/cards/h-projects-light.svg" width="100%" alt="Projects"></picture></h3>
 
-<img src="./assets/cyber-divider.svg" width="100%" alt="Divider"/>
+<p align="center">
+<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/proj-assetflow-dark.svg"><img src="profile/cards/proj-assetflow-light.svg" width="32.2%" alt="AssetFlow"></picture></a>
+<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/proj-nexus-dark.svg"><img src="profile/cards/proj-nexus-light.svg" width="32.2%" alt="Nexus"></picture></a>
+<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/proj-claimguard-dark.svg"><img src="profile/cards/proj-claimguard-light.svg" width="32.2%" alt="ClaimGuard"></picture></a>
+</p>
 
-## About Me // SYSTEM_IDENTITY
+<p align="center">
+<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/proj-more-dark.svg"><img src="profile/cards/proj-more-light.svg" width="100%" alt="PeoplePay360 and SolarIntel"></picture></a>
+</p>
 
-Computer Science undergraduate at **Nirma University** with a keen interest in software development, full-stack development, backend engineering, and problem-solving.
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-dsa-dark.svg"><img src="profile/cards/h-dsa-light.svg" width="100%" alt="Problem Solving"></picture></h3>
 
-Passionate about learning AI, exploring emerging technologies, and applying my knowledge to build practical solutions.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dsa-dark.svg"><img src="profile/cards/dsa-light.svg" width="100%" alt="400+ Total Problems Solved: LeetCode 315+, Codeforces 90+"></picture>
+</p>
 
-- **Degree:** B.Tech in Computer Science and Engineering (2024–2028)
-- **Problem Solving:** 400+ Data Structures and Algorithms problems solved
-- **Hackathon:** National Finalist — Odoo Hackathon 2026
-- **Focus:** Exploring Artificial Intelligence and Machine Learning
-- **Status:** Open to Summer 2027 internship opportunities
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-exploring-dark.svg"><img src="profile/cards/h-exploring-light.svg" width="100%" alt="Exploring"></picture></h3>
 
-<img src="./assets/cyber-divider.svg" width="100%" alt="Divider"/>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/exploring-dark.svg"><img src="profile/cards/exploring-light.svg" width="100%" alt="Currently Exploring: System Design, Backend Architecture, AI & Deep Learning, Databases, Containerization, DSA"></picture>
+</p>
 
-## Technical Skills // TECH_STACK
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-analytics-dark.svg"><img src="profile/cards/h-analytics-light.svg" width="100%" alt="Analytics"></picture></h3>
 
-| Category | Technologies |
-| :--- | :--- |
-| **Programming Languages** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts&theme=dark" alt="Programming Languages"/> |
-| **Frontend Development** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind&theme=dark" alt="Frontend Technologies"/> |
-| **Backend Development** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Technologies"/> |
-| **Databases & Caching** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark" alt="Databases"/> |
-| **AI & Machine Learning** | <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" alt="Machine Learning"/> |
-| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode&theme=dark" alt="Developer Tools"/> |
-
-<img src="./assets/cyber-divider.svg" width="100%" alt="Divider"/>
-
-## Featured Projects // DEPLOYED_MODULES
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="https://placehold.co/600x320/0A0A12/00F0FF?text=AssetFlow+Screenshot" width="100%" alt="AssetFlow Screenshot"/>
-      <br/><br/>
-      <strong>AssetFlow</strong>
-      <br/>
-      <sub>Enterprise asset management platform with lifecycle tracking, maintenance scheduling and approval workflows.</sub>
-      <br/><br/>
-      <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code>
-      <br/><br/>
-      <a href="#">Live</a> · <a href="#">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <img src="https://placehold.co/600x320/0A0A12/FF007F?text=Nexus+Screenshot" width="100%" alt="Nexus Screenshot"/>
-      <br/><br/>
-      <strong>Nexus</strong>
-      <br/>
-      <sub>Collaborative workspace with team management, task management and calendar scheduling.</sub>
-      <br/><br/>
-      <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code>
-      <br/><br/>
-      <a href="#">Live</a> · <a href="#">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <img src="https://placehold.co/600x320/0A0A12/00F0FF?text=ClaimGuard+Screenshot" width="100%" alt="ClaimGuard Screenshot"/>
-      <br/><br/>
-      <strong>ClaimGuard</strong>
-      <br/>
-      <sub>AI-powered misinformation detection and fact-checking platform.</sub>
-      <br/><br/>
-      <code>React</code> <code>Tailwind CSS</code> <code>AI APIs</code>
-      <br/><br/>
-      <a href="#">Live</a> · <a href="#">Code</a>
-    </td>
-  </tr>
-</table>
-
-| Other Projects | Description | Technologies |
-| :--- | :--- | :--- |
-| **PeoplePay360** | Human resource management and payroll automation platform. | `Full-Stack Development` |
-| **SolarIntel** | Predictive solar inverter monitoring and anomaly detection platform. | `Python` `XGBoost` `REST APIs` |
-
-<img src="./assets/cyber-divider.svg" width="100%" alt="Divider"/>
-
-## Problem Solving // ALGORITHMIC_COMBAT
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Total_Problems-400+-00F0FF?style=for-the-badge&labelColor=0A0A12" alt="Total Problems 400+"/>
-<img src="https://img.shields.io/badge/LeetCode-315+-FF007F?style=for-the-badge&logo=leetcode&logoColor=FF007F&labelColor=0A0A12" alt="LeetCode 315+"/>
-<img src="https://img.shields.io/badge/Codeforces-90+-00F0FF?style=for-the-badge&logo=codeforces&logoColor=00F0FF&labelColor=0A0A12" alt="Codeforces 90+"/>
-
-</div>
-
-<br/>
-
-Interested in algorithmic problem-solving, dynamic programming, graph algorithms, and data structures.
-
-<img src="./assets/cyber-divider.svg" width="100%" alt="Divider"/>
-
-## Currently Exploring // ACTIVE_THREADS
-
-- Software Engineering and System Design
-- Backend Architecture and REST APIs
-- Artificial Intelligence and Deep Learning
-- Database Design and Caching
-- Containerization and Deployment
-- Data Structures and Algorithms
-
-<img src="./assets/cyber-divider.svg" width="100%" alt="Divider"/>
-
-## GitHub Analytics // TELEMETRY
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline"/>
-
-<br/><br/>
+<p align="center">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline">
+</p>
 
 <details>
-<summary><strong>Expand Detailed GitHub Stats & Activity Graph</strong></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fold-analytics-dark.svg"><img src="profile/cards/fold-analytics-light.svg" width="96%" alt="GitHub Stats & Activity Graph. Click to expand or collapse."></picture></summary>
 
-<br/>
+<p align="center">
+<img width="100%" src="https://github-stats-extended.vercel.app/api?username=jp4812&show_icons=true&hide_border=false&border_color=21262D&border_radius=12&bg_color=000000&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&count_private=true" alt="GitHub Statistics"/>
+</p>
 
-<div align="center">
+<p align="center">
+<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jp4812&layout=compact&hide_border=false&border_color=21262D&border_radius=12&bg_color=000000&title_color=58A6FF&text_color=E6EDF3" alt="Most Used Languages"/>
+</p>
 
-<img width="100%" src="https://github-stats-extended.vercel.app/api?username=jp4812&show_icons=true&hide_border=false&border_color=00F0FF&border_radius=6&bg_color=0A0A12&title_color=00F0FF&icon_color=FF007F&text_color=E0E0FF&count_private=true" alt="GitHub Statistics"/>
+<p align="center">
+<img width="100%" src="https://streak-stats.demolab.com/?user=jp4812&hide_border=false&border=21262D&border_radius=12&background=000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=E6EDF3&dates=8B949E&currStreakNum=FFFFFF&sideNums=58A6FF" alt="GitHub Streak"/>
+</p>
 
-<br/><br/>
-
-<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jp4812&layout=compact&hide_border=false&border_color=FF007F&border_radius=6&bg_color=0A0A12&title_color=FF007F&text_color=E0E0FF" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="100%" src="https://streak-stats.demolab.com/?user=jp4812&hide_border=false&border=00F0FF&border_radius=6&background=0A0A12&ring=FF007F&fire=FF007F&currStreakLabel=00F0FF&sideLabels=E0E0FF&dates=8B949E&currStreakNum=FFFFFF&sideNums=00F0FF" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jp4812&bg_color=0A0A12&color=00F0FF&line=FF007F&point=00F0FF&area=true&area_color=00F0FF&hide_border=true" alt="GitHub Activity Graph"/>
-
-</div>
+<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jp4812&bg_color=000000&color=58A6FF&line=1F6FEB&point=79C0FF&area=true&area_color=1F6FEB&hide_border=true" alt="GitHub Activity Graph"/>
+</p>
 
 </details>
 
-<img src="./assets/cyber-divider.svg" width="100%" alt="Divider"/>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-education-dark.svg"><img src="profile/cards/h-education-light.svg" width="100%" alt="Education"></picture></h3>
 
-## Education & Achievements // CREDENTIALS
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/education-dark.svg"><img src="profile/cards/education-light.svg" width="100%" alt="Education and Achievements"></picture>
+</p>
 
-| Qualification / Achievement | Details |
-| :--- | :--- |
-| **B.Tech — Computer Science and Engineering** | Nirma University, 2024–2028 |
-| **CGPA** | 8.81 / 10 (Till Semester 4) |
-| **JEE Main** | 98.59 Percentile |
-| **JEE Advanced** | Qualified |
-| **Odoo Hackathon 2026** | National Finalist |
-| **IBM Certification** | AI Foundations for Everyone Specialization |
-
-<br/>
-
-<div align="center">
-
-**Stay curious. Keep learning. Keep building.**
-
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Stay curious. Keep learning. Keep building."></picture>
+</p>

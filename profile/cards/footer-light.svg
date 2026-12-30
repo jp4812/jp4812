@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96" role="img" aria-label="Footer">
+  <style>text{font-family:ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace}</style>
+  <rect x="1" y="1" width="1278" height="94" rx="16" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="2"/>
+  <text x="40" y="55" font-size="19" fill="#656D76">~/jemil $ git push origin main</text>
+  <text x="1240" y="55" font-size="19" fill="#0969DA" text-anchor="end">Stay curious. Keep learning. Keep building.</text>
+</svg>
