@@ -1,0 +1,736 @@
+{
+  "username": "jp4812",
+  "repo": "jp4812/jp4812",
+  "palette": "graphite",
+  "border": false,
+  "header": {
+    "lines": [
+      "JEMIL",
+      "PATEL"
+    ],
+    "role": "Computer Science at Nirma University",
+    "detail": "Full-stack development, backend systems & AI",
+    "photo": "assets/avatar.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "size": 460
+    },
+    "grid": 48,
+    "removeBackground": false
+  },
+  "connect": [
+    {
+      "name": "Portfolio",
+      "icon": "globe",
+      "handle": "Jemil Patel",
+      "url": "https://jemil-patel-portfolio.vercel.app/"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "handle": "Jemil Patel",
+      "url": "https://www.linkedin.com/in/jemil-patel-630292304/"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "handle": "jp4812",
+      "url": "https://github.com/jp4812"
+    },
+    {
+      "name": "Email",
+      "icon": "gmail",
+      "handle": "jemilpatel4812",
+      "url": "mailto:jemilpatel4812@gmail.com"
+    },
+    {
+      "name": "Repositories",
+      "icon": "git",
+      "handle": "jp4812",
+      "url": "https://github.com/jp4812?tab=repositories"
+    }
+  ],
+  "about": {
+    "intro": [
+      "I'm Jemil, a computer science undergraduate at Nirma University.",
+      "I build full-stack applications and explore backend architecture and AI."
+    ],
+    "commits": [
+      {
+        "message": "National finalist at the Odoo Hackathon",
+        "date": "2026"
+      },
+      {
+        "message": "Solved 400+ problems on LeetCode and Codeforces",
+        "date": "DSA"
+      },
+      {
+        "message": "B.Tech in Computer Science and Engineering | CGPA 8.81/10",
+        "date": "2024-2028"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "assetflow",
+      "name": "AssetFlow",
+      "text": "Manage enterprise assets from acquisition through approval and retirement.",
+      "tags": [
+        "React",
+        "TypeScript"
+      ],
+      "url": "https://jemil-patel-portfolio.vercel.app/"
+    },
+    {
+      "id": "nexus",
+      "name": "Nexus",
+      "text": "Manage team tasks, shared calendars and collaboration in one workspace.",
+      "tags": [
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ],
+      "url": "https://jemil-patel-portfolio.vercel.app/"
+    },
+    {
+      "id": "claimguard",
+      "name": "ClaimGuard",
+      "text": "Detect misinformation and check claims with AI.",
+      "tags": [
+        "React",
+        "Tailwind"
+      ],
+      "url": "https://jemil-patel-portfolio.vercel.app/"
+    },
+    {
+      "id": "peoplepay360",
+      "name": "PeoplePay360",
+      "text": "Manage employee records and automate payroll.",
+      "tags": [
+        "Full-stack development"
+      ],
+      "url": "https://jemil-patel-portfolio.vercel.app/"
+    },
+    {
+      "id": "solarintel",
+      "name": "SolarIntel",
+      "text": "Monitor solar inverters and detect unusual behavior.",
+      "tags": [
+        "Python",
+        "XGBoost",
+        "REST APIs"
+      ],
+      "url": "https://jemil-patel-portfolio.vercel.app/"
+    }
+  ],
+  "repos": [
+    {
+      "name": "Collaborative-Workspace",
+      "text": "Shared workspace for team collaboration."
+    },
+    {
+      "name": "Fact-Checker",
+      "text": "Tools for checking claims."
+    },
+    {
+      "name": "Drawing-Board",
+      "text": "A drawing board built with TypeScript."
+    },
+    {
+      "name": "Battleship-Game",
+      "text": "Battleship in C++."
+    },
+    {
+      "name": "Portfolio",
+      "text": "My personal portfolio."
+    },
+    {
+      "name": "neetcode-submissions",
+      "text": "My NeetCode solutions."
+    }
+  ],
+  "stack": [
+    [
+      [
+        {
+          "label": "Frontend",
+          "tools": [
+            "Next.js",
+            "React",
+            "Vue.js",
+            "TypeScript",
+            "JavaScript",
+            "Tailwind"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "Backend",
+          "tools": [
+            "Node.js",
+            "Express"
+          ]
+        },
+        {
+          "label": "Database",
+          "tools": [
+            "MongoDB",
+            "PostgreSQL",
+            "MySQL",
+            "Redis"
+          ]
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "label": "Languages",
+          "tools": [
+            "C++",
+            "C",
+            "Python"
+          ]
+        },
+        {
+          "label": "Machine learning",
+          "tools": [
+            "Scikit-Learn"
+          ]
+        },
+        {
+          "label": "Tools",
+          "tools": [
+            "Docker",
+            "Git"
+          ]
+        }
+      ]
+    ]
+  ],
+  "memes": [
+    {
+      "id": "docker",
+      "src": "Gif/docker-pull-ubuntu.gif",
+      "alt": "Meme: docker pull ubuntu"
+    },
+    {
+      "id": "linus",
+      "src": "Gif/linus-tech.gif",
+      "alt": "Meme: Linus Tech Tips"
+    },
+    {
+      "id": "tree",
+      "src": "Gif/feature-tree.gif",
+      "alt": "Meme: the feature tree"
+    },
+    {
+      "id": "python",
+      "src": "Gif/do-not-run-python-python-computer.gif",
+      "alt": "Meme: do not run Python on the computer"
+    },
+    {
+      "id": "ironman",
+      "src": "Gif/iron-man-working.gif",
+      "alt": "Iron Man working in his lab"
+    },
+    {
+      "id": "billions",
+      "src": "Gif/billions.gif",
+      "alt": "Scene from Billions"
+    }
+  ],
+  "jokes": [
+    [
+      "Why do programmers prefer dark mode?",
+      "Because light attracts bugs."
+    ],
+    [
+      "How does a sysadmin keep a fire going?",
+      "They rotate the logs."
+    ],
+    [
+      "Why did the developer go broke?",
+      "He used up all his cache."
+    ],
+    [
+      "Why do Java developers wear glasses?",
+      "Because they can't C#."
+    ],
+    [
+      "What is a cloud engineer's favourite song?",
+      "Stairway to Heaven, deployed in three regions."
+    ],
+    [
+      "Why did the Kubernetes pod break up?",
+      "It needed more space."
+    ],
+    [
+      "How many programmers does it take to change a light bulb?",
+      "None. That's a hardware problem."
+    ],
+    [
+      "Why was the JavaScript developer sad?",
+      "He didn't know how to null his feelings."
+    ],
+    [
+      "What did the AI say to the dataset?",
+      "I think I'm overfitting you."
+    ],
+    [
+      "Why don't neural networks get lonely?",
+      "They always have hidden layers."
+    ],
+    [
+      "Why did the Docker container feel safe?",
+      "It had good isolation."
+    ],
+    [
+      "What's a programmer's favourite place?",
+      "The Foo Bar."
+    ],
+    [
+      "Why did the multi-cloud architect stay calm?",
+      "No single point of failure."
+    ],
+    [
+      "Why was the GPU tired?",
+      "Too many late-night training runs."
+    ],
+    [
+      "Why do Python programmers have low self-esteem?",
+      "They're constantly comparing themselves to others."
+    ],
+    [
+      "Why did the developer quit his job?",
+      "He didn't get arrays."
+    ],
+    [
+      "What did the Git commit say to the branch?",
+      "Let's merge and never look back."
+    ],
+    [
+      "Why was the database administrator calm in the storm?",
+      "Everything was in tables."
+    ],
+    [
+      "Why did the LLM go to school?",
+      "To improve its context."
+    ],
+    [
+      "Why did the function stop calling?",
+      "It had too many arguments."
+    ],
+    [
+      "What's an SRE's favourite exercise?",
+      "Uptime."
+    ],
+    [
+      "Why did the server go to the doctor?",
+      "It had a bad case of 503."
+    ],
+    [
+      "Why did the edge function feel important?",
+      "It was always closest to the users."
+    ],
+    [
+      "Why don't APIs ever get lost?",
+      "They always follow the right path."
+    ],
+    [
+      "How do you comfort a JavaScript bug?",
+      "You console it."
+    ],
+    [
+      "Why was the Terraform engineer so relaxed?",
+      "Everything was planned."
+    ],
+    [
+      "What did the ML model say after training?",
+      "I've learned my weights."
+    ],
+    [
+      "Why did the regex break up with the string?",
+      "It found no match."
+    ],
+    [
+      "Why did the cloud bill scare the intern?",
+      "Nobody turned off the GPUs."
+    ],
+    [
+      "What's the object-oriented way to become wealthy?",
+      "Inheritance."
+    ]
+  ],
+  "folded": [
+    "repo-activity"
+  ],
+  "dailyDev": null,
+  "roadmap": null,
+  "gifs": [
+    "AIintromainmain-ezgif.com-video-to-gif-converter.gif",
+    "billiondollars.gif",
+    "billions.gif",
+    "do-not-run-python-python-computer.gif",
+    "docker-pull-ubuntu.gif",
+    "falling-down-hiro-hamada.gif",
+    "feature-tree.gif",
+    "iron-man-tony-stark.gif",
+    "iron-man-working.gif",
+    "k8s-kubernetes.gif",
+    "linus-tech.gif",
+    "pcbuild.gif"
+  ],
+  "movies": [
+    {
+      "id": "ai-dilemma",
+      "name": "The A.I. Dilemma",
+      "trailer": "xoVJKj8lcNQ"
+    },
+    {
+      "id": "social-dilemma",
+      "name": "The Social Dilemma",
+      "trailer": "uaaC57tcci0"
+    },
+    {
+      "id": "social-network",
+      "name": "The Social Network",
+      "trailer": "lB95KLmpLR4"
+    },
+    {
+      "id": "steve-jobs",
+      "name": "Steve Jobs",
+      "trailer": "aEr6K1bwIVs"
+    },
+    {
+      "id": "jobs",
+      "name": "Jobs",
+      "trailer": "FrvkCS0ZGPU"
+    },
+    {
+      "id": "blackberry",
+      "name": "BlackBerry",
+      "trailer": "cXL_HDzBQsM"
+    },
+    {
+      "id": "hummingbird",
+      "name": "The Hummingbird Project",
+      "trailer": "3-IlhKbakFA"
+    },
+    {
+      "id": "big-short",
+      "name": "The Big Short",
+      "trailer": "vgqG3ITMv1Q"
+    },
+    {
+      "id": "dumb-money",
+      "name": "Dumb Money",
+      "trailer": "bmr8YmwnZ3w"
+    },
+    {
+      "id": "tetris",
+      "name": "Tetris",
+      "trailer": "-BLM1naCfME"
+    },
+    {
+      "id": "imitation-game",
+      "name": "The Imitation Game",
+      "trailer": "nuPZUUED5uk"
+    },
+    {
+      "id": "moneyball",
+      "name": "Moneyball",
+      "trailer": "D1R-LwHbld4"
+    },
+    {
+      "id": "founder",
+      "name": "The Founder",
+      "trailer": "AX2uz2XYkbo"
+    },
+    {
+      "id": "pursuit",
+      "name": "The Pursuit of Happyness",
+      "trailer": "DMOBlEcRuw8"
+    }
+  ],
+  "socials": {
+    "instagram": null,
+    "discord": null,
+    "youtube": null,
+    "leetcode": null,
+    "steam": null,
+    "devto": null,
+    "stackoverflow": null,
+    "stardev": null
+  },
+  "spotify": null,
+  "support": [],
+  "flight": {
+    "live": {
+      "city": "Toronto",
+      "country": "Canada",
+      "at": [
+        -79.38,
+        43.65
+      ],
+      "cities": [
+        {
+          "name": "Vancouver",
+          "at": [
+            -123.1,
+            49.3
+          ],
+          "side": "l",
+          "dy": -4
+        },
+        {
+          "name": "Calgary",
+          "at": [
+            -114.1,
+            51
+          ],
+          "side": "r",
+          "dy": -8
+        },
+        {
+          "name": "Montreal",
+          "at": [
+            -73.6,
+            45.5
+          ],
+          "side": "r",
+          "dy": -14
+        }
+      ]
+    },
+    "from": {
+      "city": "Mumbai",
+      "country": "India",
+      "at": [
+        72.88,
+        19.08
+      ],
+      "cities": [
+        {
+          "name": "Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "side": "r",
+          "dy": -4
+        },
+        {
+          "name": "Ahmedabad",
+          "at": [
+            72.6,
+            23
+          ],
+          "side": "l",
+          "dy": -4
+        },
+        {
+          "name": "Bengaluru",
+          "at": [
+            77.6,
+            13
+          ],
+          "side": "r",
+          "dy": 4
+        }
+      ]
+    },
+    "willing": [
+      {
+        "code": "US",
+        "name": "USA",
+        "cities": [
+          {
+            "name": "San Francisco",
+            "at": [
+              -122.4,
+              37.8
+            ],
+            "side": "l",
+            "dy": -2
+          },
+          {
+            "name": "Los Angeles",
+            "at": [
+              -118.2,
+              34.1
+            ],
+            "side": "l",
+            "dy": 2
+          },
+          {
+            "name": "Chicago",
+            "at": [
+              -87.6,
+              41.9
+            ],
+            "side": "l",
+            "dy": -8
+          },
+          {
+            "name": "New York",
+            "at": [
+              -74,
+              40.7
+            ],
+            "side": "r",
+            "dy": 8
+          }
+        ]
+      },
+      {
+        "code": "GB",
+        "name": "UK",
+        "cities": [
+          {
+            "name": "Manchester",
+            "at": [
+              -2.2,
+              53.5
+            ],
+            "side": "l",
+            "dy": -6
+          },
+          {
+            "name": "London",
+            "at": [
+              -0.1,
+              51.5
+            ],
+            "side": "l",
+            "dy": 6
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "name": "Germany",
+        "cities": [
+          {
+            "name": "Berlin",
+            "at": [
+              13.4,
+              52.5
+            ],
+            "side": "r",
+            "dy": -6
+          },
+          {
+            "name": "Munich",
+            "at": [
+              11.6,
+              48.1
+            ],
+            "side": "r",
+            "dy": 6
+          }
+        ]
+      },
+      {
+        "code": "SG",
+        "name": "Singapore",
+        "cities": [
+          {
+            "name": "Singapore",
+            "at": [
+              103.8,
+              1.35
+            ],
+            "side": "r",
+            "dy": 4
+          }
+        ]
+      },
+      {
+        "code": "NZ",
+        "name": "New Zealand",
+        "cities": [
+          {
+            "name": "Auckland",
+            "at": [
+              174.8,
+              -36.8
+            ],
+            "side": "l",
+            "dy": -6
+          },
+          {
+            "name": "Wellington",
+            "at": [
+              174.8,
+              -41.3
+            ],
+            "side": "l",
+            "dy": 8
+          }
+        ]
+      },
+      {
+        "code": "AU",
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney",
+            "at": [
+              151.2,
+              -33.9
+            ],
+            "side": "l",
+            "dy": -6
+          },
+          {
+            "name": "Melbourne",
+            "at": [
+              145,
+              -37.8
+            ],
+            "side": "l",
+            "dy": 8
+          },
+          {
+            "name": "Perth",
+            "at": [
+              115.9,
+              -32
+            ],
+            "side": "l",
+            "dy": 0
+          }
+        ]
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "name": "AI Foundations for Everyone",
+      "issuer": "IBM",
+      "date": "Specialization",
+      "icon": "AI"
+    },
+    {
+      "name": "Odoo Hackathon",
+      "issuer": "National finalist",
+      "date": "2026",
+      "icon": "O"
+    },
+    {
+      "name": "JEE Main",
+      "issuer": "Percentile",
+      "date": "98.59",
+      "icon": "98.59"
+    },
+    {
+      "name": "JEE Advanced",
+      "issuer": "Qualified",
+      "date": "India",
+      "icon": "JEE"
+    }
+  ]
+}

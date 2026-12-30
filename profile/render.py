@@ -4,7 +4,7 @@
 import os
 import html
 
-OUT_DIR = os.path.join(os.path.dirname(__file__), "cards")
+OUT_DIR = os.path.join(os.path.dirname(__file__), "legacy-cards")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # 5x7 pixel font for section headings & header name

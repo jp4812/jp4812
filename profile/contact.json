@@ -1,0 +1,26 @@
+[
+  {
+    "name": "LinkedIn",
+    "icon": "linkedin",
+    "handle": "Jemil Patel",
+    "url": "https://www.linkedin.com/in/jemil-patel-630292304/",
+    "id": "linkedin",
+    "label": "Jemil Patel"
+  },
+  {
+    "name": "GitHub",
+    "icon": "github",
+    "handle": "jp4812",
+    "url": "https://github.com/jp4812",
+    "id": "github",
+    "label": "jp4812"
+  },
+  {
+    "name": "Email",
+    "icon": "gmail",
+    "handle": "jemilpatel4812",
+    "url": "mailto:jemilpatel4812@gmail.com",
+    "id": "gmail",
+    "label": "jemilpatel4812@gmail.com"
+  }
+]
