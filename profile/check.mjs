@@ -13,7 +13,7 @@ for (const src of sources) {
   }
   const file = '../'+src;
   const meta = await sharp(file).metadata();
-  if(meta.format==='webp' && !src.endsWith('featured-maplelaw.webp')) {
+  if(meta.format==='webp') {
     assert(meta.pages>1,src);
     animated++;
   }
@@ -23,6 +23,6 @@ for (const src of sources) {
     if(/@keyframes|<animate/.test(svg)) animated++;
   }
 }
-assert.equal([...sources].filter(s=>s.endsWith('.webp')).length,20);
+assert.equal([...sources].filter(s=>s.endsWith('.webp')).length,7);
 assert.equal([...sources].filter(s=>s.endsWith('.gif')).length,12);
 console.log(sources.size,'sources,',animated,'local files with animation');

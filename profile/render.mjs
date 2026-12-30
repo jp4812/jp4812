@@ -53,11 +53,6 @@ const ctx = { config, gh, sample, longest, avatar: await avatarGrid() };
 const jobs = []; // [name, (theme) => Card]
 const add = (name, fn) => { jobs.push([name, fn]); return name; };
 
-import { flight } from './cards-work.mjs';
-import { rasterFlags } from './flags.mjs';
-const flags = await rasterFlags();
-add('flight', t => flight(t, {config:{work:config.flight},flags}));
-add('fold-flight', t => intro.fold(t,'Flight animation','Mumbai to Toronto'));
 for(const [i,item] of config.achievements.entries()) {
   const badge = await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">
     <path fill="#1f6feb" d="M64 2L120 33V95L64 126L8 95V33Z"/>
@@ -127,7 +122,7 @@ config.support.forEach((item, i) => add(`support-${item.id}`, t => more.qr(t, it
 const HEADINGS = {
   spotify:'Spotify',support:'Support me',connect:'Connect with me', education:'Education', stats:'GitHub stats', repos:'Top repositories',
   contributions:'Contributions', 'repo-activity':'README activity', stars:'Stars and trophies',
-  projects:'Projects', featured:'Reference gallery', social:'Social stats', stack:'Tech stack',
+  projects:'Projects', social:'Social stats', stack:'Tech stack',
   memes:'GIFs, memes & jokes',contact:"Let's connect", exploring:'Exploring',
 };
 const FOLD_NOTES = {'repo-activity':'issues, PRs, commits'};
@@ -189,7 +184,6 @@ const analytics = `<p align="center">
 const typing = "https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Jemil+Patel;Computer+Science+%40+Nirma+University;Full-stack+development+%7C+Backend+engineering+%7C+AI";
 alt.education = 'Nirma University, B.Tech CSE, 2024-2028. Odoo Hackathon national finalist.';
 alt.exploring = 'System design, backend architecture, AI, databases, containers and algorithms';
-const gallery = [["project-maplelawai.webp", "MapleLawAI screenshot"], ["project-documentwhispers.webp", "Document Whispers screenshot"], ["project-edgesurf.webp", "EdgeSurf screenshot"], ["project-supergpt.webp", "Super GPT screenshot"], ["featured-sara.webp", "Sara AI for Canadian Tire: AI-enhanced shopping experience"], ["featured-weather.webp", "Weather 3D AI app: AI, Wikipedia and local news widgets"], ["featured-gemini.webp", "Fast Gemini Nano: Local AI that runs inside Chrome"], ["featured-content.webp", "AI-powered content: Content generation with several LLMs"], ["featured-maplelaw.webp", "MapleLaw AI: Legal information for Canadians"], ["featured-streaming.webp", "4K60 streaming setup: High-performance streaming and replay"], ["featured-cloudnative.webp", "Cloud-native web apps: Next.js, React, Django, Docker, K8s"], ["featured-next.webp", "Next project?: Let's build something together"]];
 alt['fold-movies'] = 'Movies and documentaries from the reference collection';
 for (const movie of config.movies) alt['movie-'+movie.id] = movie.name;
 const movies = `<details>
@@ -209,8 +203,7 @@ ${row(config.gifs.map(file =>
 const SECTIONS = [
   ['connect', [row(config.connect.map(c => pic(`connect-${c.icon}`, D.fifth, c.url))),
     row(`<img src="https://komarev.com/ghpvc/?username=${config.username}&label=Profile%20views&color=${THEMES.dark.badge}&style=for-the-badge" alt="Profile views">\n<img src="https://img.shields.io/github/followers/jp4812?label=Followers&color=1F6FEB&style=for-the-badge" alt="Followers">`),
-    row(pic('about', D.full)),
-    `<details>\n<summary>${pic('fold-flight','96%')}</summary>\n\n${row(pic('flight',D.full))}\n\n</details>`]],
+    row(pic('about', D.full))]],
 
   ['education',[row(pic('education',D.full)), row(config.achievements.map((item,i)=>pic('achievement-'+i,D.fifth)),media('cert-next.webp',D.fifth,'More milestones ahead'))]],
   ['stats', [row(pic('stats', D.half), pic('languages', D.half)), row(pic('streak-ring', D.half), pic('rank', D.half)),
@@ -222,8 +215,6 @@ const SECTIONS = [
   ['stars', [row(pic('star-history', D.full, `https://github.com/${config.repo}/stargazers`)), row(pic('trophies', D.full))]],
 
   ['projects',[row(config.projects.map(p => pic('project-'+p.id,D.half,p.url)),media('cert-next.webp',D.fifth,'More projects ahead'))]],
-  ['featured',[row('<a href="https://github.com/KenanGain/KenanGain">Animated demos by Kenan Gain</a>'),
-    row(media('showcase.webp',D.full,'Project showcase')),row(gallery.map(([file,label])=>media(file,D.half,label)))]],
   ['social',[row(SOCIAL.map((v,i)=>pic('social-'+v.icon,D.third,v.url))),
     (config.dailyDev || config.roadmap) && row(config.dailyDev && `<img width="24%" src="https://api.daily.dev/devcards/v2/${config.dailyDev}.png?type=default" alt="daily.dev">`,
         config.roadmap && `<img width="24%" src="https://roadmap.sh/card/tall/${config.roadmap}?variant=dark" alt="roadmap.sh">`)]],

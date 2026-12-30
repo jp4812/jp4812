@@ -27,15 +27,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me. I'm Jemil, a computer science undergraduate at Nirma University. I build full-stack applications and explore backend architecture and AI. 2026: National finalist at the Odoo Hackathon DSA: Solved 400+ problems on LeetCode and Codeforces 2024-2028: B.Tech in Computer Science and Engineering | CGPA 8.81/10"></picture>
 </p>
 
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fold-flight-dark.svg"><img src="profile/cards/fold-flight-light.svg" width="96%" alt="Flight animation: Mumbai to Toronto. Click to open or close."></picture></summary>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/flight-dark.svg"><img src="profile/cards/flight-light.svg" width="100%" alt="Flight animation from Mumbai to Toronto"></picture>
-</p>
-
-</details>
-
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-education-dark.svg"><img src="profile/cards/h-education-light.svg" width="100%" alt="Education"></picture></h3>
 
 <p align="center">
@@ -153,31 +144,6 @@
 <a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-peoplepay360-dark.svg"><img src="profile/cards/project-peoplepay360-light.svg" width="49.2%" alt="PeoplePay360: Manage employee records and automate payroll. Built with Full-stack development."></picture></a>
 <a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-solarintel-dark.svg"><img src="profile/cards/project-solarintel-light.svg" width="49.2%" alt="SolarIntel: Monitor solar inverters and detect unusual behavior. Built with Python, XGBoost, REST APIs."></picture></a>
 <img src="profile/media/cert-next.webp" width="18.9%" alt="More projects ahead">
-</p>
-
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-featured-dark.svg"><img src="profile/cards/h-featured-light.svg" width="100%" alt="Reference gallery"></picture></h3>
-
-<p align="center">
-<a href="https://github.com/KenanGain/KenanGain">Animated demos by Kenan Gain</a>
-</p>
-
-<p align="center">
-<img src="profile/media/showcase.webp" width="100%" alt="Project showcase">
-</p>
-
-<p align="center">
-<img src="profile/media/project-maplelawai.webp" width="49.2%" alt="MapleLawAI screenshot">
-<img src="profile/media/project-documentwhispers.webp" width="49.2%" alt="Document Whispers screenshot">
-<img src="profile/media/project-edgesurf.webp" width="49.2%" alt="EdgeSurf screenshot">
-<img src="profile/media/project-supergpt.webp" width="49.2%" alt="Super GPT screenshot">
-<img src="profile/media/featured-sara.webp" width="49.2%" alt="Sara AI for Canadian Tire: AI-enhanced shopping experience">
-<img src="profile/media/featured-weather.webp" width="49.2%" alt="Weather 3D AI app: AI, Wikipedia and local news widgets">
-<img src="profile/media/featured-gemini.webp" width="49.2%" alt="Fast Gemini Nano: Local AI that runs inside Chrome">
-<img src="profile/media/featured-content.webp" width="49.2%" alt="AI-powered content: Content generation with several LLMs">
-<img src="profile/media/featured-maplelaw.webp" width="49.2%" alt="MapleLaw AI: Legal information for Canadians">
-<img src="profile/media/featured-streaming.webp" width="49.2%" alt="4K60 streaming setup: High-performance streaming and replay">
-<img src="profile/media/featured-cloudnative.webp" width="49.2%" alt="Cloud-native web apps: Next.js, React, Django, Docker, K8s">
-<img src="profile/media/featured-next.webp" width="49.2%" alt="Next project?: Let's build something together">
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-social-dark.svg"><img src="profile/cards/h-social-light.svg" width="100%" alt="Social stats"></picture></h3>
