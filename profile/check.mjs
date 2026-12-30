@@ -22,7 +22,8 @@ for (const src of sources) {
     if(/@keyframes|<animate/.test(svg)) animated++;
   }
 }
-assert.equal([...sources].filter(s=>s.endsWith('.webp')).length,6);
+assert.equal([...sources].filter(s=>s.endsWith('.webp')).length,7);
+assert.match(readme, /h-achievements-light[\s\S]*?achievement-3-light[\s\S]*?cert-next\.webp[\s\S]*?h-projects-light/);
 assert.equal([...sources].filter(s=>s.endsWith('.gif')).length,0);
 assert.doesNotMatch(readme, /grid-snake|fold-analytics|repo-activity|readme-activity|star-history|cards\/rank-|cards\/streak-(?:light|dark)|reference collection/i);
 assert.equal(readme.match(/<details>/g)?.length,2);

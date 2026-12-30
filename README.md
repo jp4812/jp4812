@@ -33,10 +33,11 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-achievements-dark.svg"><img src="profile/cards/h-achievements-light.svg" width="100%" alt="Achievements"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-0-dark.svg"><img src="profile/cards/achievement-0-light.svg" width="24%" alt="AI Foundations for Everyone, IBM, Specialization"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-1-dark.svg"><img src="profile/cards/achievement-1-light.svg" width="24%" alt="Odoo Hackathon, National finalist, 2026"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-2-dark.svg"><img src="profile/cards/achievement-2-light.svg" width="24%" alt="JEE Main, Percentile, 98.59"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-3-dark.svg"><img src="profile/cards/achievement-3-light.svg" width="24%" alt="JEE Advanced, Qualified, India"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-0-dark.svg"><img src="profile/cards/achievement-0-light.svg" width="18.9%" alt="AI Foundations for Everyone, IBM, Specialization"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-1-dark.svg"><img src="profile/cards/achievement-1-light.svg" width="18.9%" alt="Odoo Hackathon, National finalist, 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-2-dark.svg"><img src="profile/cards/achievement-2-light.svg" width="18.9%" alt="JEE Main, Percentile, 98.59"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievement-3-dark.svg"><img src="profile/cards/achievement-3-light.svg" width="18.9%" alt="JEE Advanced, Qualified, India"></picture>
+<img src="profile/media/cert-next.webp" width="18.9%" alt="Still waiting">
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-projects-dark.svg"><img src="profile/cards/h-projects-light.svg" width="100%" alt="Projects"></picture></h3>

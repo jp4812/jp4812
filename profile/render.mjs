@@ -174,7 +174,10 @@ const SECTIONS = [
   ['connect', [row(config.connect.map(c => pic('icon-'+c.icon, '44', c.url)))]],
   ['about', [row(pic('about', D.full))]],
   ['education', [row(pic('university', D.full))]],
-  ['achievements', [row(config.achievements.map((item,i) => pic('achievement-'+i, D.quarter)))]],
+  ['achievements', [row(
+    config.achievements.map((item,i) => pic('achievement-'+i, D.fifth)),
+    media('cert-next.webp', D.fifth, 'Still waiting'),
+  )]],
   ['projects', [row(config.projects.map(p => pic('project-'+p.id, D.half, p.url)))]],
   ['repos', [row(config.repos.map(r => pic('repo-'+r.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), D.third, repoUrl(r.name))))]],
   ['stack', [row(pic('stack-1', D.full)), row(pic('stack-2', D.full))]],
