@@ -1,11 +1,11 @@
 <!-- Made by profile/render.mjs. Edit profile/config.json and run "npm run render" in profile/, not this file. -->
 
 <p align="center">
-<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="JEMIL PATEL: Computer Science at Nirma University. Full-stack development, backend systems &amp; AI. Photo and name drawn in squares."></picture></a>
+<a href="https://jemil-patel-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="JEMIL PATEL. Still learning. Still growing. Still curious. A pixel-art coding desk at night."></picture></a>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Jemil+Patel;Computer+Science+%40+Nirma+University;Full-stack+development+%7C+Backend+engineering+%7C+AI" alt="Jemil Patel | Computer Science at Nirma University | Full-stack development, backend engineering and AI">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Jemil+Patel;Still%20learning.%20Still%20growing.%20Still%20curious." alt="Jemil Patel | Still learning. Still growing. Still curious.">
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-connect-dark.svg"><img src="profile/cards/h-connect-light.svg" width="100%" alt="Connect with me"></picture></h3>
@@ -21,13 +21,13 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-about-dark.svg"><img src="profile/cards/h-about-light.svg" width="100%" alt="About"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me. I'm Jemil, a computer science undergraduate at Nirma University. I build full-stack applications and explore backend architecture and AI. 2026: National finalist at the Odoo Hackathon DSA: Solved 400+ problems on LeetCode and Codeforces 2024-2028: B.Tech in Computer Science and Engineering | CGPA 8.81/10"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me. I'm Jemil Patel, a Computer Science and Engineering undergraduate at Nirma University. I'm interested in software development, web applications, machine learning, and AI. 2026: National finalist at the Odoo Hackathon DSA: Solved 400+ problems on LeetCode and Codeforces 2024-2028: B.Tech in Computer Science and Engineering | CGPA 8.81/10"></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-education-dark.svg"><img src="profile/cards/h-education-light.svg" width="100%" alt="Education"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/university-dark.svg"><img src="profile/cards/university-light.svg" width="100%" alt="Nirma University, B.Tech — Computer Science and Engineering, 2024–2028. CGPA 8.81 / 10 (Till Semester 4)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/university-dark.svg"><img src="profile/cards/university-light.svg" width="100%" alt="Nirma University, B.Tech — Computer Science and Engineering, 2024–2028. CGPA 8.81 / 10 (Till Semester 4). River Dale Academy, HSC 87%. Bhulka Vihar School, SSC 93%"></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-achievements-dark.svg"><img src="profile/cards/h-achievements-light.svg" width="100%" alt="Achievements"></picture></h3>
@@ -53,18 +53,17 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-repos-dark.svg"><img src="profile/cards/h-repos-light.svg" width="100%" alt="Top Repositories"></picture></h3>
 
 <p align="center">
+<a href="https://asset-flow-teal.vercel.app/login"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-assetflow-dark.svg"><img src="profile/cards/repo-assetflow-light.svg" width="32.2%" alt="AssetFlow: Manage enterprise assets from acquisition through approval and retirement. Open demo"></picture></a>
+<a href="https://github.com/ManPatel8032/PeoplePay360"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-peoplepay360-dark.svg"><img src="profile/cards/repo-peoplepay360-light.svg" width="32.2%" alt="PeoplePay360: Manage employee records and automate payroll. View repository"></picture></a>
 <a href="https://github.com/jp4812/Collaborative-Workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-collaborative-workspace-dark.svg"><img src="profile/cards/repo-collaborative-workspace-light.svg" width="32.2%" alt="Collaborative-Workspace: Shared workspace for team collaboration. JavaScript, 0 stars"></picture></a>
 <a href="https://github.com/jp4812/Fact-Checker"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-fact-checker-dark.svg"><img src="profile/cards/repo-fact-checker-light.svg" width="32.2%" alt="Fact-Checker: Tools for checking claims. TypeScript, 1 star"></picture></a>
-<a href="https://github.com/jp4812/Drawing-Board"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-drawing-board-dark.svg"><img src="profile/cards/repo-drawing-board-light.svg" width="32.2%" alt="Drawing-Board: A drawing board built with TypeScript. TypeScript, 0 stars"></picture></a>
 <a href="https://github.com/jp4812/Battleship-Game"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-battleship-game-dark.svg"><img src="profile/cards/repo-battleship-game-light.svg" width="32.2%" alt="Battleship-Game: Battleship in C++. C++, 0 stars"></picture></a>
-<a href="https://github.com/jp4812/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-portfolio-dark.svg"><img src="profile/cards/repo-portfolio-light.svg" width="32.2%" alt="Portfolio: My personal portfolio. JavaScript, 0 stars"></picture></a>
-<a href="https://github.com/jp4812/neetcode-submissions"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-neetcode-submissions-dark.svg"><img src="profile/cards/repo-neetcode-submissions-light.svg" width="32.2%" alt="neetcode-submissions: My NeetCode solutions. C++, 0 stars"></picture></a>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-stack-dark.svg"><img src="profile/cards/h-stack-light.svg" width="100%" alt="Tech Stack"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-1-dark.svg"><img src="profile/cards/stack-1-light.svg" width="100%" alt="Tech stack: web, data and cloud. Frontend: Next.js, React, Vue.js, TypeScript, JavaScript, Tailwind. Backend: Node.js, Express. Database: MongoDB, PostgreSQL, MySQL, Redis"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-1-dark.svg"><img src="profile/cards/stack-1-light.svg" width="100%" alt="Tech stack: web, data and cloud. Frontend: React, Vue.js, TypeScript, JavaScript, Tailwind. Backend: Node.js, Express. Database: MongoDB, PostgreSQL, MySQL, Redis"></picture>
 </p>
 
 <p align="center">
@@ -74,7 +73,7 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-exploring-dark.svg"><img src="profile/cards/h-exploring-light.svg" width="100%" alt="Exploring"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/exploring-dark.svg"><img src="profile/cards/exploring-light.svg" width="100%" alt="System design, backend architecture, AI, databases, containers and algorithms"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/exploring-dark.svg"><img src="profile/cards/exploring-light.svg" width="100%" alt="Software Engineering and System Design, Cloud Computing, Microservices"></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-solving-dark.svg"><img src="profile/cards/h-solving-light.svg" width="100%" alt="Problem Solving"></picture></h3>

@@ -1,26 +1,14 @@
 // Header, section headings, About, Connect, certifications, why/roadmap and footer.
 import { Card, SIZE, pixelText, rng, hash, drawIcon, textWidth, brandColor } from './lib.mjs';
 
-// Header: photo as a 40 x 40 grid of squares, name in a pixel font on a contribution graph.
-export function header(theme, { config, avatar }) {
+import { codingDesk } from './desk.mjs';
+
+export function header(theme, { config }) {
   const h = config.header, c = new Card(theme, SIZE.full, 420, {
-    title: `${h.lines.join(' ')}: ${h.role}`, desc: `${h.detail}. Photo and name drawn in squares.`,
+    title: h.lines.join(' '), desc: `${h.detail} A pixel-art coding desk at night.`,
   });
   const T = c.T;
-
-  // Photo. avatar[y][x] is -1 for removed background, otherwise 0 (dark pixel) to 1 (bright pixel).
-  const N = avatar.length, P = 344 / N, S = P * 0.86, X0 = 44, Y0 = 38, bands = new Map(), L = T.face.length - 1;
-  const color = h.color !== false && avatar.colors;
-  avatar.forEach((row, y) => row.forEach((v, x) => {
-    const band = Math.floor((x + y) / 6), q = Math.round(v * L), shade = v < 0 ? -1 : (theme === 'dark' ? q : L - q);
-    const key = `${band}|${color && v >= 0 ? avatar.colors[y][x] : shade}`;
-    if (!bands.has(key)) bands.set(key, []);
-    bands.get(key).push([X0 + x * P, Y0 + y * P]);
-  }));
-  for (const [key, cells] of bands) {
-    const [bandText, fill] = key.split('|'), band = Number(bandText), shade = Number(fill);
-    c.add(c.squares(cells, S, fill.startsWith('#') ? fill : shade < 0 ? T.lv[0] : T.face[shade], { cls: c.anim('show', 0.1 + band * 0.09) }));
-  }
+  codingDesk(c);
 
   // Name grid.
   const GP = 17, GS = 13.6, COLS = 46, ROWS = 17, GX = 440, GY = 36, rand = rng('header' + h.lines.join());
@@ -43,7 +31,7 @@ export function header(theme, { config, avatar }) {
     `<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>`);
   c.add(`<g clip-path="url(#nm)"><rect x="0" y="${GY}" width="180" height="${ROWS * GP}" fill="url(#gl)" class="${c.anim('sweep', 0, { origin: 'left', timing: 'ease-in-out' })}"/></g>`);
 
-  c.add(c.text(GX, 370, h.role, { size: 26, weight: 700 }), c.text(GX, 403, h.detail, { size: 20, fill: T.sub }));
+  c.add(c.fit(GX, 376, h.detail, 780, { size: 26, weight: 700 }));
   return c;
 }
 
@@ -106,7 +94,7 @@ export function cert(theme, item, i, badge) {
   const W = SIZE.fifth, c = new Card(theme, W, 290, { title: `${item.name}, ${item.issuer}, ${item.date}` });
   const T = c.T;
   c.add(`<rect x="16" y="16" width="${W - 32}" height="150" rx="12" fill="${T.lv[0]}"/>`);
-  c.add(`<image x="${W / 2 - 64}" y="27" width="128" height="128" href="${badge}" class="${c.anim('once', 0.15 + (i % 5) * 0.1, { duration: 0.6, count: 1 })}"/>`);
+  c.add(`<g transform="translate(${W / 2 - 64} 27)"><g class="${c.anim('once', 0.15 + (i % 5) * 0.1, { duration: 0.6, count: 1 })}">${badge}</g></g>`);
   const lines = c.wrap(item.name, W - 32, 17);
   lines.slice(0, 3).forEach((l, k) => c.add(k === 2 && lines.length > 3 ? c.fit(16, 196 + k * 22, l + ' …', W - 32, { size: 17, weight: 700 }) : c.text(16, 196 + k * 22, l, { size: 17, weight: 700 })));
   c.add(c.fit(16, 268, `${item.issuer} · ${item.date}`, W - 32, { size: 14, fill: T.sub }));

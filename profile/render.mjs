@@ -21,44 +21,19 @@ const gh = read('data/github.json'), sample = false;
 STYLE.border = !process.argv.includes('--no-border') && config.border !== false;
 const argPalette = process.argv.includes('--palette') ? process.argv[process.argv.indexOf('--palette') + 1] : null;
 usePalette(argPalette ?? config.palette ?? 'mono');
-async function avatarGrid() {
-  const { photo, crop, grid: N = 40, removeBackground = true } = config.header;
-  const { data } = await sharp(path.join(HERE, photo)).extract({ left: crop.left, top: crop.top, width: crop.size, height: crop.size })
-    .resize(N, N, { kernel: 'lanczos3' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
-  const px = (x, y) => { const i = (y * N + x) * 3; return [data[i], data[i + 1], data[i + 2]]; };
-  const lum = ([r, g, b]) => 0.3 * r + 0.59 * g + 0.11 * b, sat = c => Math.max(...c) - Math.min(...c);
-  // Background: pale, grey cells joined to the edge.
-  const bg = Array.from({ length: N }, () => Array(N).fill(false)), stack = [];
-  for (let i = 0; i < N; i++) stack.push([i, 0], [i, N - 1], [0, i], [N - 1, i]);
-  while (removeBackground && stack.length) {
-    const [x, y] = stack.pop();
-    if (x < 0 || y < 0 || x >= N || y >= N || bg[y][x]) continue;
-    const c = px(x, y);
-    if (sat(c) > 34 || lum(c) < 150) continue;
-    bg[y][x] = true;
-    stack.push([x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]);
-  }
-  const ls = [];
-  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) if (!bg[y][x]) ls.push(lum(px(x, y)));
-  ls.sort((a, b) => a - b);
-  const lo = ls[Math.floor(ls.length * 0.04)], hi = ls[Math.floor(ls.length * 0.96)];
-  const grid = Array.from({ length: N }, (_, y) => Array.from({ length: N }, (_, x) =>
-    bg[y][x] ? -1 : Math.max(0, Math.min(1, (lum(px(x, y)) - lo) / (hi - lo)))));
-  // The photo's own colours, rounded to 16 steps a channel so squares of one colour share a path.
-  const q = v => Math.min(255, Math.round(v / 17) * 17).toString(16).padStart(2, '0');
-  grid.colors = Array.from({ length: N }, (_, y) => Array.from({ length: N }, (_, x) => bg[y][x] ? null : '#' + px(x, y).map(q).join('').toUpperCase()));
-  return grid;
-}
-const ctx = { config, gh, sample, longest, avatar: await avatarGrid() };
+const ctx = { config, gh, sample, longest };
 const jobs = []; // [name, (theme) => Card]
 const add = (name, fn) => { jobs.push([name, fn]); return name; };
 
-for(const [i,item] of config.achievements.entries()) {
-  const badge = await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">
-    <path fill="#1f6feb" d="M64 2L120 33V95L64 126L8 95V33Z"/>
-    <text x="64" y="76" font-size="${item.icon.length>3?29:40}" font-family="monospace" font-weight="bold" text-anchor="middle" fill="white">${esc(item.icon)}</text>
-  </svg>`)).png().toBuffer();
-  add('achievement-'+i,t=>intro.cert(t,item,i,'data:image/png;base64,'+badge.toString('base64')));
+// Inline Lucide's 24-unit artwork so each badge is self-contained.
+for (const [i, item] of config.achievements.entries()) {
+  const source = fs.readFileSync(path.join(HERE, 'assets/icons/lucide', item.icon + '.svg'), 'utf8');
+  const paths = source.match(/<(?:path|circle)\b[^>]*\/>/g);
+  if (!paths) throw new Error(`No icon geometry for ${item.icon}`);
+  const badge = `<path fill="#1f6feb" d="M64 2L120 33V95L64 126L8 95V33Z"/>
+    <g transform="translate(64 64) scale(3) translate(-12 -12)" fill="none" stroke="white"
+       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${paths.join('')}</g>`;
+  add('achievement-' + i, t => intro.cert(t, item, i, badge));
 }
 add('header', t => intro.header(t, ctx));
 add('about', t => intro.about(t, ctx));
@@ -67,13 +42,34 @@ config.connect.forEach((item, i) => add(`icon-${item.icon}`, theme => {
   const bob = c.anim('bob', 1 + i * 0.25, { duration: 7, timing: 'ease-in-out' });
   return c.add(`<g class="${bob}">${drawIcon(c, item.icon, 10, 10, 36, brandColor(item.icon, c.T))}</g>`);
 }));
+add('exploring', theme => {
+  const topics = config.exploring;
+  const c = new Card(theme, 1280, 46 * (topics.length + 1), {title: topics.join(', ')});
+  topics.forEach((topic, i) => {
+    const y = 46 * (i + 1);
+    c.add(c.sq(40, y - 6, 12, c.T.ink, {r: 3}),
+      c.text(66, y + 7, topic, {size: 22}));
+  });
+  return c;
+});
 add('university', theme => {
-  const {school, degree, years, cgpa} = config.education;
-  const c = new Card(theme, 1280, 172, {title: `${school}, ${degree}, ${years}. CGPA ${cgpa}`});
-  return c.add(c.text(40, 54, school, {size: 30, weight: 700}),
+  const {school, degree, years, cgpa, schools} = config.education;
+  const c = new Card(theme, 1280, 172 + schools.length * 80, {
+    title: `${school}, ${degree}, ${years}. CGPA ${cgpa}`,
+    desc: schools.map(s => `${s.name}, ${s.level} ${s.score}`).join('. '),
+  });
+  c.add(c.text(40, 54, school, {size: 30, weight: 700}),
     c.text(1240, 54, years, {size: 22, fill: c.T.ink, anchor: 'end'}),
     c.text(40, 99, degree, {size: 23}),
     c.text(40, 139, 'CGPA ' + cgpa, {size: 20, fill: c.T.sub}));
+  schools.forEach(({name, level, score}, i) => {
+    const y = 172 + i * 80;
+    c.add(`<path d="M40 ${y}H1240" stroke="${c.T.border}" stroke-width="2"/>`,
+      c.text(40, y + 50, name, {size: 26, weight: 700}),
+      c.text(1010, y + 50, level, {size: 22, fill: c.T.sub}),
+      c.text(1240, y + 50, score, {size: 24, weight: 700, fill: c.T.ink, anchor: 'end'}));
+  });
+  return c;
 });
 add('stats', t => st.stats(t, ctx));
 add('languages', t => st.languages(t, ctx));
@@ -83,7 +79,10 @@ add('langs-commit', t => gs.langsByCommit(t, ctx));
 add('activity', t => gs.activity(t, ctx));
 add('summary', t => st.summary(t, ctx));
 add('trophies', t => st.trophies(t, ctx));
-config.repos.forEach((item, i) => add(`repo-${item.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, t => st.repo(t, item, i, ctx)));
+const topRepos = config.repos.map(item => item.project
+  ? config.projects.find(project => project.id === item.project)
+  : item);
+topRepos.forEach((item, i) => add(`repo-${item.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, t => st.repo(t, item, i, ctx)));
 config.projects.forEach((p, i) => add(`project-${p.id}`, t => more.project(t, p, i)));
 config.stack.forEach((rows, i) => add(`stack-${i + 1}`, t => more.stack(t, rows, i ? 'Tech stack: languages, ML and tools' : 'Tech stack: web, data and cloud')));
 add('joke', t => more.joke(t, ctx));
@@ -160,8 +159,7 @@ const row = (...items) => `<p align="center">\n${items.flat().filter(Boolean).jo
 const h = id => `<h3 align="center">${pic(`h-${id}`, DISPLAY.full)}</h3>`;
 const D = DISPLAY;
 const repoUrl = n => `https://github.com/${config.username}/${n}`;
-const typing = "https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Jemil+Patel;Computer+Science+%40+Nirma+University;Full-stack+development+%7C+Backend+engineering+%7C+AI";
-alt.exploring = 'System design, backend architecture, AI, databases, containers and algorithms';
+const typing = "https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Jemil+Patel;" + encodeURIComponent(config.header.detail);
 for (const movie of config.movies) alt['movie-'+movie.id] = movie.name;
 const skyline = `<picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
@@ -179,7 +177,7 @@ const SECTIONS = [
     media('cert-next.webp', D.fifth, 'Still waiting'),
   )]],
   ['projects', [row(config.projects.map(p => pic('project-'+p.id, D.half, p.url)))]],
-  ['repos', [row(config.repos.map(r => pic('repo-'+r.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), D.third, repoUrl(r.name))))]],
+  ['repos', [row(topRepos.map(r => pic('repo-'+r.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), D.third, r.url ?? repoUrl(r.name))))]],
   ['stack', [row(pic('stack-1', D.full)), row(pic('stack-2', D.full))]],
   ['exploring', [row(pic('exploring', D.full))]],
   ['solving', [row(SOCIAL.filter(v => ['leetcode','codeforces'].includes(v.icon)).map(v => pic('social-'+v.icon,D.half,v.url)))]],
@@ -206,7 +204,7 @@ const SECTIONS = [
 const readme = [
   `<!-- Made by profile/render.mjs. Edit profile/config.json and run "npm run render" in profile/, not this file. -->`,
   row(pic('header', D.full, config.connect[0].url)),
-  row(`<img src="${typing}" alt="Jemil Patel | Computer Science at Nirma University | Full-stack development, backend engineering and AI">`),
+  row(`<img src="${typing}" alt="Jemil Patel | ${esc(config.header.detail)}">`),
   ...SECTIONS.map(section),
   row(pic('footer', D.full)),
 ].join('\n\n') + '\n';

@@ -240,19 +240,24 @@ export function trophies(theme, { gh, sample, longest }) {
 
 // One repository: a third-width card, so six make a 3 x 2 grid.
 export function repo(theme, item, i, { gh }) {
-  const r = gh.repos[item.name] ?? {}, W = SIZE.third;
-  const c = new Card(theme, W, 220, { title: `${item.name}: ${item.text} ${r.language ?? ''}, ${r.stars ?? 0} star${r.stars === 1 ? '' : 's'}` });
+  const r = item.url ? null : gh.repos[item.name], W = SIZE.third;
+  const demo = item.url && new URL(item.url).hostname !== 'github.com';
+  const label = demo ? 'Open demo' : 'View repository';
+  const c = new Card(theme, W, 220, { title: !r ? `${item.name}: ${item.text} ${label}` : `${item.name}: ${item.text} ${r.language ?? ''}, ${r.stars ?? 0} star${r.stars === 1 ? '' : 's'}` });
   const T = c.T;
-  c.add(drawIcon(c, 'github', 24, 24, 24, T.text), c.fit(60, 43, item.name, W - 120, { size: 19, weight: 700 }));
+  c.add(drawIcon(c, demo ? 'globe' : 'github', 24, 24, 24, T.text), c.fit(60, 43, item.name, W - 120, { size: 19, weight: 700 }));
   c.wrap(item.text, W - 48, 16).slice(0, 3).forEach((l, k) => c.add(c.text(24, 84 + k * 24, l, { size: 16, fill: T.sub })));
-  let x = 24;
-  if (r.language) {
-    c.add(`<circle cx="${x + 6}" cy="186" r="6" fill="${LANG_COLOR[r.language] ?? T.sub}"/>`, c.text(x + 19, 191, r.language, { size: 15 }));
-    x += 19 + textWidth(r.language, 15) + 22;
+  if (!r) c.add(c.text(24, 191, label, { size: 15, fill: T.ink }));
+  else {
+    let x = 24;
+    if (r.language) {
+      c.add(`<circle cx="${x + 6}" cy="186" r="6" fill="${LANG_COLOR[r.language] ?? T.sub}"/>`, c.text(x + 19, 191, r.language, { size: 15 }));
+      x += 19 + textWidth(r.language, 15) + 22;
+    }
+    c.add(drawIcon(c, 'star', x, 177, 16, brandColor('star', T)), c.text(x + 22, 191, fmt(r.stars ?? 0), { size: 15 }));
+    x += 22 + textWidth(fmt(r.stars ?? 0), 15) + 22;
+    c.add(c.text(x, 191, `${fmt(r.forks ?? 0)} forks`, { size: 15, fill: T.sub }));
   }
-  c.add(drawIcon(c, 'star', x, 177, 16, brandColor('star', T)), c.text(x + 22, 191, fmt(r.stars ?? 0), { size: 15 }));
-  x += 22 + textWidth(fmt(r.stars ?? 0), 15) + 22;
-  c.add(c.text(x, 191, `${fmt(r.forks ?? 0)} forks`, { size: 15, fill: T.sub }));
   [[0, 0], [1, 0], [0, 1], [1, 1]].forEach(([dx, dy], k) => c.add(c.sq(W - 52 + dx * 13, 24 + dy * 13, 10, T.lv[1 + ((k + i) % 4)], { r: 2 })));
   return c;
 }

@@ -8,16 +8,7 @@
       "JEMIL",
       "PATEL"
     ],
-    "role": "Computer Science at Nirma University",
-    "detail": "Full-stack development, backend systems & AI",
-    "photo": "assets/avatar.jpg",
-    "crop": {
-      "left": 0,
-      "top": 0,
-      "size": 460
-    },
-    "grid": 48,
-    "removeBackground": false
+    "detail": "Still learning. Still growing. Still curious."
   },
   "connect": [
     {
@@ -53,8 +44,8 @@
   ],
   "about": {
     "intro": [
-      "I'm Jemil, a computer science undergraduate at Nirma University.",
-      "I build full-stack applications and explore backend architecture and AI."
+      "I'm Jemil Patel, a Computer Science and Engineering undergraduate at Nirma University.",
+      "I'm interested in software development, web applications, machine learning, and AI."
     ],
     "commits": [
       {
@@ -126,6 +117,12 @@
   ],
   "repos": [
     {
+      "project": "assetflow"
+    },
+    {
+      "project": "peoplepay360"
+    },
+    {
       "name": "Collaborative-Workspace",
       "text": "Shared workspace for team collaboration."
     },
@@ -134,20 +131,8 @@
       "text": "Tools for checking claims."
     },
     {
-      "name": "Drawing-Board",
-      "text": "A drawing board built with TypeScript."
-    },
-    {
       "name": "Battleship-Game",
       "text": "Battleship in C++."
-    },
-    {
-      "name": "Portfolio",
-      "text": "My personal portfolio."
-    },
-    {
-      "name": "neetcode-submissions",
-      "text": "My NeetCode solutions."
     }
   ],
   "stack": [
@@ -156,7 +141,6 @@
         {
           "label": "Frontend",
           "tools": [
-            "Next.js",
             "React",
             "Vue.js",
             "TypeScript",
@@ -473,31 +457,40 @@
       "name": "AI Foundations for Everyone",
       "issuer": "IBM",
       "date": "Specialization",
-      "icon": "AI"
+      "icon": "brain"
     },
     {
       "name": "Odoo Hackathon",
       "issuer": "National finalist",
       "date": "2026",
-      "icon": "O"
+      "icon": "award"
     },
     {
       "name": "JEE Main",
       "issuer": "Percentile",
       "date": "98.59",
-      "icon": "98.59"
+      "icon": "chart-column"
     },
     {
       "name": "JEE Advanced",
       "issuer": "Qualified",
       "date": "India",
-      "icon": "JEE"
+      "icon": "graduation-cap"
     }
+  ],
+  "exploring": [
+    "Software Engineering and System Design",
+    "Cloud Computing",
+    "Microservices"
   ],
   "education": {
     "school": "Nirma University",
     "degree": "B.Tech \u2014 Computer Science and Engineering",
     "years": "2024\u20132028",
-    "cgpa": "8.81 / 10 (Till Semester 4)"
+    "cgpa": "8.81 / 10 (Till Semester 4)",
+    "schools": [
+      {"name": "River Dale Academy", "level": "HSC", "score": "87%"},
+      {"name": "Bhulka Vihar School", "level": "SSC", "score": "93%"}
+    ]
   }
 }
