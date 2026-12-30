@@ -8,7 +8,6 @@ for (const src of sources) {
   if (/^https:/.test(src)) {
     const url = new URL(src);
     for (const key of ['username','user']) if(url.searchParams.has(key)) assert.equal(url.searchParams.get(key),'jp4812');
-    if(src.includes('snake')) assert(src.includes('/jp4812/jp4812/output/'));
     continue;
   }
   const file = '../'+src;
@@ -23,6 +22,15 @@ for (const src of sources) {
     if(/@keyframes|<animate/.test(svg)) animated++;
   }
 }
-assert.equal([...sources].filter(s=>s.endsWith('.webp')).length,7);
-assert.equal([...sources].filter(s=>s.endsWith('.gif')).length,12);
+assert.equal([...sources].filter(s=>s.endsWith('.webp')).length,6);
+assert.equal([...sources].filter(s=>s.endsWith('.gif')).length,0);
+assert.doesNotMatch(readme, /grid-snake|fold-analytics|repo-activity|readme-activity|star-history|cards\/rank-|cards\/streak-(?:light|dark)|reference collection/i);
+assert.equal(readme.match(/<details>/g)?.length,2);
+const config = JSON.parse(fs.readFileSync('config.json'));
+const urls = config.projects.map(p => p.url).filter(Boolean);
+assert.equal(new Set(urls).size, urls.length);
+for (const p of config.projects) {
+  const line = readme.split('\n').find(line => line.includes('project-'+p.id+'-light.svg'));
+  assert(line && (p.url ? line.includes('href="'+p.url+'"') : !line.includes('href=')),p.name);
+}
 console.log(sources.size,'sources,',animated,'local files with animation');

@@ -80,7 +80,7 @@
         "React",
         "TypeScript"
       ],
-      "url": "https://jemil-patel-portfolio.vercel.app/"
+      "url": "https://asset-flow-teal.vercel.app/login"
     },
     {
       "id": "nexus",
@@ -91,7 +91,7 @@
         "Express.js",
         "MongoDB"
       ],
-      "url": "https://jemil-patel-portfolio.vercel.app/"
+      "url": "https://github.com/jp4812/Collaborative-Workspace"
     },
     {
       "id": "claimguard",
@@ -101,7 +101,7 @@
         "React",
         "Tailwind"
       ],
-      "url": "https://jemil-patel-portfolio.vercel.app/"
+      "url": "https://github.com/jp4812/Fact-Checker"
     },
     {
       "id": "peoplepay360",
@@ -110,7 +110,7 @@
       "tags": [
         "Full-stack development"
       ],
-      "url": "https://jemil-patel-portfolio.vercel.app/"
+      "url": "https://github.com/ManPatel8032/PeoplePay360"
     },
     {
       "id": "solarintel",
@@ -121,7 +121,7 @@
         "XGBoost",
         "REST APIs"
       ],
-      "url": "https://jemil-patel-portfolio.vercel.app/"
+      "url": "https://github.com/nisarg-gandhi/latent-space-hackamined"
     }
   ],
   "repos": [
@@ -365,7 +365,8 @@
     ]
   ],
   "folded": [
-    "repo-activity"
+    "trophies",
+    "beyond"
   ],
   "dailyDev": null,
   "roadmap": null,
@@ -492,5 +493,11 @@
       "date": "India",
       "icon": "JEE"
     }
-  ]
+  ],
+  "education": {
+    "school": "Nirma University",
+    "degree": "B.Tech \u2014 Computer Science and Engineering",
+    "years": "2024\u20132028",
+    "cgpa": "8.81 / 10 (Till Semester 4)"
+  }
 }

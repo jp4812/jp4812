@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { DISPLAY, rng, esc, longest, usePalette, THEMES, STYLE } from './lib.mjs';
+import { Card, drawIcon, brandColor, DISPLAY, rng, esc, longest, usePalette, THEMES, STYLE } from './lib.mjs';
 import * as intro from './cards-intro.mjs';
 import * as st from './cards-stats.mjs';
 import * as more from './cards-more.mjs';
@@ -62,19 +62,26 @@ for(const [i,item] of config.achievements.entries()) {
 }
 add('header', t => intro.header(t, ctx));
 add('about', t => intro.about(t, ctx));
-config.connect.forEach((item, i) => add(`connect-${item.icon}`, t => intro.connect(t, item, i)));
+config.connect.forEach((item, i) => add(`icon-${item.icon}`, theme => {
+  const c = new Card(theme, 56, 56, { title: item.name, frame: false });
+  const bob = c.anim('bob', 1 + i * 0.25, { duration: 7, timing: 'ease-in-out' });
+  return c.add(`<g class="${bob}">${drawIcon(c, item.icon, 10, 10, 36, brandColor(item.icon, c.T))}</g>`);
+}));
+add('university', theme => {
+  const {school, degree, years, cgpa} = config.education;
+  const c = new Card(theme, 1280, 172, {title: `${school}, ${degree}, ${years}. CGPA ${cgpa}`});
+  return c.add(c.text(40, 54, school, {size: 30, weight: 700}),
+    c.text(1240, 54, years, {size: 22, fill: c.T.ink, anchor: 'end'}),
+    c.text(40, 99, degree, {size: 23}),
+    c.text(40, 139, 'CGPA ' + cgpa, {size: 20, fill: c.T.sub}));
+});
 add('stats', t => st.stats(t, ctx));
 add('languages', t => st.languages(t, ctx));
 add('streak-ring', t => gs.streakRing(t, ctx));
-add('rank', t => gs.rank(t, ctx));
 add('langs-repo', t => gs.langsByRepo(t, ctx));
 add('langs-commit', t => gs.langsByCommit(t, ctx));
 add('activity', t => gs.activity(t, ctx));
-add('repo-activity', t => gs.repoActivity(t, ctx));
-add('streak', t => st.streak(t, ctx));
 add('summary', t => st.summary(t, ctx));
-add('readme-activity', t => st.readmeActivity(t, ctx));
-add('star-history', t => st.starHistory(t, ctx));
 add('trophies', t => st.trophies(t, ctx));
 config.repos.forEach((item, i) => add(`repo-${item.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, t => st.repo(t, item, i, ctx)));
 config.projects.forEach((p, i) => add(`project-${p.id}`, t => more.project(t, p, i)));
@@ -120,14 +127,17 @@ const artistPics = await Promise.all((S.spotify?.artists ?? []).slice(0, 5).map(
 }
 config.support.forEach((item, i) => add(`support-${item.id}`, t => more.qr(t, item, i, 315)));
 const HEADINGS = {
-  spotify:'Spotify',support:'Support me',connect:'Connect with me', education:'Education', stats:'GitHub stats', repos:'Top repositories',
-  contributions:'Contributions', 'repo-activity':'README activity', stars:'Stars and trophies',
-  projects:'Projects', social:'Social stats', stack:'Tech stack',
-  memes:'GIFs, memes & jokes',contact:"Let's connect", exploring:'Exploring',
+  connect:'Connect with me', about:'About', education:'Education', achievements:'Achievements',
+  projects:'Projects', repos:'Top Repositories', stack:'Tech Stack', exploring:'Exploring',
+  solving:'Problem Solving', stats:'GitHub Stats', contributions:'Contributions',
+  trophies:'Trophies', beyond:'Beyond Code', movies:'Movies & Documentaries',
+  memes:'GIFs, memes & jokes', contact:"Let's Connect", spotify:'Spotify', support:'Support me',
 };
-const FOLD_NOTES = {'repo-activity':'issues, PRs, commits'};
-for (const [id, title] of Object.entries(HEADINGS)) add(`h-${id}`, t => intro.heading(t, title.replace('and', '&')));
-for (const id of config.folded ?? []) add(`fold-${id}`, t => intro.fold(t, HEADINGS[id].replace('and', '&'), FOLD_NOTES[id]));
+const FOLD_NOTES = {trophies:'GitHub milestones', beyond:'Movies, memes, joke & game'};
+for (const [id,title] of Object.entries(HEADINGS)) {
+  if (config.folded.includes(id)) add('fold-'+id, t => intro.fold(t,title,FOLD_NOTES[id]));
+  else add('h-'+id, t => intro.heading(t,title));
+}
 fs.mkdirSync(CARDS, { recursive: true });
 const alt = {};
 for (const [name, fn] of jobs) for (const theme of ['light', 'dark']) {
@@ -150,85 +160,46 @@ const row = (...items) => `<p align="center">\n${items.flat().filter(Boolean).jo
 const h = id => `<h3 align="center">${pic(`h-${id}`, DISPLAY.full)}</h3>`;
 const D = DISPLAY;
 const repoUrl = n => `https://github.com/${config.username}/${n}`;
-const analytics = `<p align="center">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline">
-</p>
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jp4812/jp4812/output/github-contribution-grid-snake-dark.svg">
-<img src="https://raw.githubusercontent.com/jp4812/jp4812/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph for jp4812">
-</picture>
-</p>
-
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fold-analytics-dark.svg"><img src="profile/cards/fold-analytics-light.svg" width="96%" alt="GitHub Stats & Activity Graph. Click to expand or collapse."></picture></summary>
-
-<p align="center">
-<img width="100%" src="https://github-stats-extended.vercel.app/api?username=jp4812&show_icons=true&hide_border=false&border_color=21262D&border_radius=12&bg_color=000000&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&count_private=true" alt="GitHub Statistics"/>
-</p>
-
-<p align="center">
-<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jp4812&layout=compact&hide_border=false&border_color=21262D&border_radius=12&bg_color=000000&title_color=58A6FF&text_color=E6EDF3" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
-<img width="100%" src="https://streak-stats.demolab.com/?user=jp4812&hide_border=false&border=21262D&border_radius=12&background=000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=E6EDF3&dates=8B949E&currStreakNum=FFFFFF&sideNums=58A6FF" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jp4812&bg_color=000000&color=58A6FF&line=1F6FEB&point=79C0FF&area=true&area_color=1F6FEB&hide_border=true" alt="GitHub Activity Graph"/>
-</p>
-
-</details>`;
 const typing = "https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Jemil+Patel;Computer+Science+%40+Nirma+University;Full-stack+development+%7C+Backend+engineering+%7C+AI";
-alt.education = 'Nirma University, B.Tech CSE, 2024-2028. Odoo Hackathon national finalist.';
 alt.exploring = 'System design, backend architecture, AI, databases, containers and algorithms';
-alt['fold-movies'] = 'Movies and documentaries from the reference collection';
 for (const movie of config.movies) alt['movie-'+movie.id] = movie.name;
-const movies = `<details>
-<summary>${pic('fold-movies','96%')}</summary>
-
-${row(config.movies.map(m =>
-  pic('movie-'+m.id,D.half,'https://www.youtube.com/watch?v='+m.trailer)))}
-
-</details>`;
-const originals = `<details>
-<summary>Original GIFs from the reference repository</summary>
-
-${row(config.gifs.map(file =>
-  `<img src="https://raw.githubusercontent.com/KenanGain/KenanGain/main/Gif/${file}" width="32.2%" alt="${file}">`))}
-
-</details>`;
+const skyline = `<picture>
+<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
+<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D Contribution Skyline">
+</picture>`;
+const section = ([id, body]) => config.folded.includes(id)
+  ? `<details>\n<summary>${pic('fold-'+id, '96%')}</summary>\n\n${body.join('\n\n')}\n\n</details>`
+  : [h(id), ...body].filter(Boolean).join('\n\n');
 const SECTIONS = [
-  ['connect', [row(config.connect.map(c => pic(`connect-${c.icon}`, D.fifth, c.url))),
-    row(`<img src="https://komarev.com/ghpvc/?username=${config.username}&label=Profile%20views&color=${THEMES.dark.badge}&style=for-the-badge" alt="Profile views">\n<img src="https://img.shields.io/github/followers/jp4812?label=Followers&color=1F6FEB&style=for-the-badge" alt="Followers">`),
-    row(pic('about', D.full))]],
-
-  ['education',[row(pic('education',D.full)), row(config.achievements.map((item,i)=>pic('achievement-'+i,D.fifth)),media('cert-next.webp',D.fifth,'More milestones ahead'))]],
-  ['stats', [row(pic('stats', D.half), pic('languages', D.half)), row(pic('streak-ring', D.half), pic('rank', D.half)),
-    row(pic('langs-repo', D.half), pic('langs-commit', D.half)), row(pic('activity', D.full)), analytics]],
-  ['repos', [row(config.repos.map(r => pic(`repo-${r.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, D.third, repoUrl(r.name))))]],
-  ['contributions', [row(pic('streak', D.full, `https://github.com/${config.username}`)),
-    row(pic('summary', D.half), pic('readme-activity', D.half, `https://github.com/${config.repo}/commits/main`))]],
-  ['repo-activity', [row(pic('repo-activity', D.full, `https://github.com/${config.repo}/pulse`))]],
-  ['stars', [row(pic('star-history', D.full, `https://github.com/${config.repo}/stargazers`)), row(pic('trophies', D.full))]],
-
-  ['projects',[row(config.projects.map(p => pic('project-'+p.id,D.half,p.url)),media('cert-next.webp',D.fifth,'More projects ahead'))]],
-  ['social',[row(SOCIAL.map((v,i)=>pic('social-'+v.icon,D.third,v.url))),
+  ['connect', [row(config.connect.map(c => pic('icon-'+c.icon, '44', c.url)))]],
+  ['about', [row(pic('about', D.full))]],
+  ['education', [row(pic('university', D.full))]],
+  ['achievements', [row(config.achievements.map((item,i) => pic('achievement-'+i, D.quarter)))]],
+  ['projects', [row(config.projects.map(p => pic('project-'+p.id, D.half, p.url)))]],
+  ['repos', [row(config.repos.map(r => pic('repo-'+r.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), D.third, repoUrl(r.name))))]],
+  ['stack', [row(pic('stack-1', D.full)), row(pic('stack-2', D.full))]],
+  ['exploring', [row(pic('exploring', D.full))]],
+  ['solving', [row(SOCIAL.filter(v => ['leetcode','codeforces'].includes(v.icon)).map(v => pic('social-'+v.icon,D.half,v.url)))]],
+  ['stats', [
+    row(SOCIAL.filter(v => !['leetcode','codeforces'].includes(v.icon)).map(v => pic('social-'+v.icon,D.third,v.url))),
+    row(pic('stats', D.half), pic('languages', D.half)),
+    row(pic('langs-repo', D.half), pic('langs-commit', D.half)),
+    section(['trophies',[row(pic('trophies', D.full))]]),
     (config.dailyDev || config.roadmap) && row(config.dailyDev && `<img width="24%" src="https://api.daily.dev/devcards/v2/${config.dailyDev}.png?type=default" alt="daily.dev">`,
         config.roadmap && `<img width="24%" src="https://roadmap.sh/card/tall/${config.roadmap}?variant=dark" alt="roadmap.sh">`)]],
-  ['stack', [row(pic('stack-1', D.full)), row(pic('stack-2', D.full))]],
-  ['exploring',[row(pic('exploring',D.full)), movies]],
-  ['memes', [row(config.memes.map(m => media(`meme-${m.id}.webp`, D.third, m.alt))), row(pic('joke', D.full)), row(pic('game', D.full)), originals]],
+  ['contributions', [row(skyline), row(pic('streak-ring', D.half), pic('summary', D.half)), row(pic('activity', D.full))]],
+  ['beyond', [
+    h('movies'),
+    row(config.movies.map(m => pic('movie-'+m.id,D.half,'https://www.youtube.com/watch?v='+m.trailer))),
+    h('memes'),
+    row(config.memes.map(m => media('meme-'+m.id+'.webp', D.third, m.alt))),
+    row(pic('joke', D.full)), row(pic('game', D.full)),
+  ]],
   ...(config.spotify ? [['spotify',[row(pic('spotify-playlist',D.half,config.spotify.url)),row(pic('spotify-artists',D.full,config.spotify.url))]]] : []),
   ...(config.support.length ? [['support',[row(config.support.map(v=>pic('support-'+v.id,D.quarter,v.url)))]]] : []),
-  ['contact', [row(contact.map(c => pic(`contact-${c.id}`, D.third, c.url)))]],
+  ['contact', [row(contact.map(c => pic('contact-'+c.id, D.third, c.url))),
+    row(`<img src="https://komarev.com/ghpvc/?username=${config.username}&label=Profile%20views&color=${THEMES.dark.badge}&style=for-the-badge" alt="Profile views">\n<img src="https://img.shields.io/github/followers/jp4812?label=Followers&color=1F6FEB&style=for-the-badge" alt="Followers">`)]],
 ];
-const folded = new Set(config.folded ?? []);
-const section = ([id, body]) => folded.has(id)
-  ? `<details>\n<summary>${pic(`fold-${id}`, '96%')}</summary>\n\n${body.join('\n\n')}\n\n</details>`
-  : [h(id), ...body].filter(Boolean).join('\n\n');
 const readme = [
   `<!-- Made by profile/render.mjs. Edit profile/config.json and run "npm run render" in profile/, not this file. -->`,
   row(pic('header', D.full, config.connect[0].url)),
