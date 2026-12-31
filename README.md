@@ -90,20 +90,20 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49.2%" alt="GitHub stats. Commits: 219, PRs: 24, Issues: 0, Stars: 1, Repos: 13"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49.2%" alt="Languages. JavaScript 38%, TypeScript 24%, HTML 16%, CSS 16%, Python 3%, Java 2%, Other 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49.2%" alt="GitHub stats. Commits: 247, PRs: 24, Issues: 0, Stars: 1, Repos: 13"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49.2%" alt="Languages. JavaScript 42%, TypeScript 22%, HTML 15%, CSS 15%, Python 3%, Java 2%, Other 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-repo-dark.svg"><img src="profile/cards/langs-repo-light.svg" width="49.2%" alt="Top languages by repo. Python 4 repos, C++ 2 repos, JavaScript 2 repos, TypeScript 2 repos, Java 1 repos."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-commit-dark.svg"><img src="profile/cards/langs-commit-light.svg" width="49.2%" alt="Top languages by commit. JavaScript 49 commits, Python 28 commits, C++ 23 commits, TypeScript 10 commits, Java 4 commits."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-repo-dark.svg"><img src="profile/cards/langs-repo-light.svg" width="49.2%" alt="Top languages by repo. Python 3 repos, JavaScript 3 repos, C++ 2 repos, TypeScript 2 repos, Java 1 repos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-commit-dark.svg"><img src="profile/cards/langs-commit-light.svg" width="49.2%" alt="Top languages by commit. JavaScript 110 commits, Jupyter Notebook 46 commits, TypeScript 38 commits, Python 26 commits, C++ 22 commits, Java 4 commits."></picture>
 </p>
 
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fold-trophies-dark.svg"><img src="profile/cards/fold-trophies-light.svg" width="96%" alt="Trophies: GitHub milestones. Click to open or close."></picture></summary>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 219, level 4 of 6. Contributions 283, level 4 of 6. Stars 1, level 1 of 6. Repos 13, level 2 of 6. Followers 2, level 1 of 6. Streak 7, level 3 of 6. Pull requests 24, level 2 of 6. Issues 0, level 0 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 247, level 4 of 6. Contributions 288, level 4 of 6. Stars 1, level 1 of 6. Repos 13, level 2 of 6. Followers 2, level 1 of 6. Streak 7, level 3 of 6. Pull requests 24, level 2 of 6. Issues 0, level 0 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
 </p>
 
 </details>
@@ -118,12 +118,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 283 contributions since Jun 8, 2025. Current streak 3 days. Longest streak 7 days, Dec 18, 2026 to Dec 24, 2026."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 283 contributions since 2025: 2025 25, 2026 258. Longest streak 7 days. 2 followers."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 288 contributions since Jun 8, 2025. Current streak 3 days. Longest streak 7 days, Dec 18, 2026 to Dec 24, 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 288 contributions since 2025: 2025 25, 2026 263. Longest streak 7 days. 2 followers."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Activity. 271 contributions in the last year, 13 public repos, on GitHub for 1 year. Busiest week: 38 contributions."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Activity. 276 contributions in the last year, 13 public repos, on GitHub for 1 year. Busiest week: 38 contributions."></picture>
 </p>
 
 <details>
@@ -160,7 +160,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the regex break up with the string? A: It found no match."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the cloud bill scare the intern? A: Nobody turned off the GPUs."></picture>
 </p>
 
 <p align="center">
