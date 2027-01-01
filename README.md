@@ -118,8 +118,8 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 288 contributions since Jun 8, 2025. Current streak 3 days. Longest streak 7 days, Dec 18, 2026 to Dec 24, 2026."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 288 contributions since 2025: 2025 25, 2026 263. Longest streak 7 days. 2 followers."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 288 contributions since Jun 8, 2025. Current streak 0 days. Longest streak 7 days, Dec 18, 2026 to Dec 24, 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 288 contributions since 2025: 2025 25, 2026 263, 2027 0. Longest streak 7 days. 2 followers."></picture>
 </p>
 
 <p align="center">
@@ -160,7 +160,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the cloud bill scare the intern? A: Nobody turned off the GPUs."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: What's the object-oriented way to become wealthy? A: Inheritance."></picture>
 </p>
 
 <p align="center">
